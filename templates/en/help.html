@@ -1,0 +1,29 @@
+<div class="sh-help">
+<p><b>Shelly Manager</b> connects Shelly devices of all generations (Gen1 to Gen4), Bluetooth (BLU/BTHome) and Zigbee devices to Loxone, locally and without cloud. <a href="doku.html" target="_blank">Full documentation (German)</a></p>
+<details open><summary>1. Quick start</summary><ol>
+<li><b>Geräte → Jetzt suchen</b> (Devices → Search), enter a name, <b>Hinzufügen</b> (Add).</li>
+<li>Open <b>Loxone</b>, choose the Miniserver, tick <b>UDP aktiv</b> for the device.</li>
+<li>Download <b>UDP-Eingänge</b> and <b>HTTP-Ausgänge</b> and import both templates in Loxone Config.</li></ol></details>
+<details><summary>2. Devices</summary><ul>
+<li>Battery devices: wake them up, then click <b>Verbinden</b>. The long search (up to 36 h) finds devices that report once a day.</li>
+<li>Double click a name to set a friendly name; the check box restores the original. The name is written to the device name of the Shelly and read from there.</li>
+<li>Rooms and categories come from your Loxone project file (.Loxone), read in the browser only.</li>
+<li>Bars show the signal strength, the battery symbol the charge.</li></ul></details>
+<details><summary>3. Loxone</summary><ul>
+<li><b>Direkt:</b> the Shelly itself sends values by UDP and receives commands by HTTP. One port per Shelly; duplicates are marked red.</li>
+<li>Switch states copied one by one: source 102 → 0, source 116 → 1 (already set in the template).</li>
+<li><b>MQTT:</b> subscribe to <code>shelly/#</code> in the MQTT gateway and copy values and commands.</li>
+<li>Gen1 values, Zigbee, script-received Bluetooth and Loxone colours are available by MQTT only.</li></ul></details>
+<details><summary>4. Bluetooth and Zigbee</summary><ul>
+<li>BLU devices are paired with a Gen3, Gen4 or Gen2 Pro device, or received by a script on other Gen2+ devices.</li>
+<li>Zigbee devices need a Zigbee stick and Zigbee2MQTT; a Shelly cannot act as coordinator.</li></ul></details>
+<details><summary>5. Actions and firmware</summary><ul>
+<li><b>⚡ Actions</b>: the Shelly calls a Miniserver, another Shelly or any server. Use a Loxone user with few rights; the login is stored readable in the Shelly.</li>
+<li><b>Firmware wählen</b>: stable, beta or (expert mode) an own address.</li></ul></details>
+<details><summary>6. Troubleshooting</summary><ul>
+<li>Not found: same network? Add other networks in the settings, wake up battery devices.</li>
+<li>No UDP values: UDP active, same port in Loxone, no duplicate port, Shelly restarted? Only changes are sent.</li>
+<li>No MQTT values: check the subscription and whether the service is running.</li></ul></details>
+<p>Source: <a href="https://shelly-api-docs.shelly.cloud/gen2/" target="_blank" rel="noopener">Shelly API documentation</a></p>
+</div>
+<style>.sh-help details{border-top:1px solid #ddd;padding:7px 0}.sh-help summary{cursor:pointer;font-weight:bold}.sh-help ul,.sh-help ol{padding-left:18px;margin:6px 0}.sh-help li,.sh-help p{white-space:normal}</style>

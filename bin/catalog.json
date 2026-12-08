@@ -1,0 +1,2242 @@
+{
+"api": "2.2.1",
+"blu": {
+"BluMotionZB": {
+"battery": false,
+"components": [],
+"gen": 0,
+"path": "/docs-ble/Devices/BLU_ZB/BluMotionZB",
+"title": "Shelly BLU Motion ZB"
+},
+"blu_remote": {
+"battery": false,
+"components": [],
+"gen": 0,
+"path": "/docs-ble/Devices/BLU_ZB/blu_remote",
+"title": "Shelly BLU Remote Control ZB"
+},
+"button": {
+"battery": false,
+"components": [],
+"gen": 0,
+"path": "/docs-ble/Devices/BLU/button",
+"title": "Shelly BLU Button"
+},
+"button1_ZB": {
+"battery": false,
+"components": [],
+"gen": 0,
+"path": "/docs-ble/Devices/BLU_ZB/button1_ZB",
+"title": "Shelly BLU Button Tough 1 ZB"
+},
+"button22_ZB": {
+"battery": false,
+"components": [],
+"gen": 0,
+"path": "/docs-ble/Devices/BLU_ZB/button22_ZB",
+"title": "Shelly BLU Wall Switch 4 ZB"
+},
+"button4_ZB": {
+"battery": false,
+"components": [],
+"gen": 0,
+"path": "/docs-ble/Devices/BLU_ZB/button4_ZB",
+"title": "Shelly BLU RC Button 4 ZB"
+},
+"distance": {
+"battery": false,
+"components": [],
+"gen": 0,
+"path": "/docs-ble/Devices/BLU_ZB/distance",
+"title": "Shelly BLU Distance"
+},
+"dw": {
+"battery": false,
+"components": [],
+"gen": 0,
+"path": "/docs-ble/Devices/BLU/dw",
+"title": "Shelly BLU Door Window"
+},
+"dw_ZB": {
+"battery": false,
+"components": [],
+"gen": 0,
+"path": "/docs-ble/Devices/BLU_ZB/dw_ZB",
+"title": "Shelly BLU Door/Window ZB"
+},
+"ht": {
+"battery": false,
+"components": [],
+"gen": 0,
+"path": "/docs-ble/Devices/BLU/ht",
+"title": "Shelly BLU H&T (Humidity and temperature sensor)"
+},
+"ht_ZB": {
+"battery": false,
+"components": [],
+"gen": 0,
+"path": "/docs-ble/Devices/BLU_ZB/ht_ZB",
+"title": "Shelly BLU H&T ZB"
+},
+"ht_display": {
+"battery": false,
+"components": [
+"BLE"
+],
+"gen": 0,
+"path": "/docs-ble/Devices/BLU_ZB/ht_display",
+"title": "Shelly BLU H&T Display ZB"
+},
+"motion": {
+"battery": false,
+"components": [],
+"gen": 0,
+"path": "/docs-ble/Devices/BLU/motion",
+"title": "Shelly BLU Motion"
+},
+"trv": {
+"battery": false,
+"components": [],
+"gen": 0,
+"path": "/docs-ble/Devices/BLU_ZB/trv",
+"title": "Shelly BLU TRV (Thermostatic Radiator Valve)"
+},
+"wall_eu": {
+"battery": false,
+"components": [],
+"gen": 0,
+"path": "/docs-ble/Devices/BLU/wall_eu",
+"title": "Shelly BLU Wall Switch 4"
+},
+"wall_us": {
+"battery": false,
+"components": [],
+"gen": 0,
+"path": "/docs-ble/Devices/BLU/wall_us",
+"title": "Shelly BLU RC Button 4"
+},
+"wstation": {
+"battery": false,
+"components": [],
+"gen": 0,
+"path": "/docs-ble/Devices/BLU_ZB/wstation",
+"title": "Ecowitt WS90 - Weather Station"
+}
+},
+"components": {
+"BLE": [
+"AdvertiseOnce",
+"CloudRelay",
+"DeletePairedDevice",
+"GetConfig",
+"GetStatus",
+"ListPairedDevices",
+"Scanner",
+"SendBTHomeCommand",
+"SetConfig",
+"StartAssociations",
+"StartBluTrvAssociations",
+"StartPairing",
+"StopPairing"
+],
+"BTHomeControl": [
+"Create",
+"DeleteAll",
+"Enumerate",
+"GetConfig",
+"GetStatus",
+"List",
+"SetConfig",
+"StartLearning",
+"StopLearning",
+"Update"
+],
+"BTHomeDevice": [
+"GetConfig",
+"GetKnownObjects",
+"GetStatus",
+"SetConfig"
+],
+"BTHomeSensor": [
+"GetConfig",
+"GetStatus",
+"SetConfig"
+],
+"Boolean": [
+"GetConfig",
+"GetStatus",
+"Set",
+"SetConfig"
+],
+"Button": [
+"GetConfig",
+"GetStatus",
+"SetConfig",
+"Trigger"
+],
+"CB": [
+"GetConfig",
+"GetLog",
+"GetLogs",
+"GetStatus",
+"Set",
+"SetConfig"
+],
+"CCT": [
+"DimDown",
+"DimStop",
+"DimUp",
+"GetConfig",
+"GetStatus",
+"Set",
+"SetConfig",
+"Toggle"
+],
+"Camera": [
+"AddZone",
+"CaptureImage",
+"DeleteZone",
+"GetCapabilities",
+"GetConfig",
+"GetStatus",
+"PlaySound",
+"Set",
+"SetConfig",
+"StartRecording",
+"StopRecording"
+],
+"CameraZone": [
+"GetConfig",
+"GetStatus",
+"SetConfig"
+],
+"Cloud": [
+"GetConfig",
+"GetStatus",
+"SetConfig"
+],
+"Cover": [
+"Calibrate",
+"Close",
+"GetConfig",
+"GetStatus",
+"GoToPosition",
+"Open",
+"ResetCounters",
+"SetConfig",
+"Stop"
+],
+"DALI": [
+"GetConfig",
+"GetStatus",
+"PingKnownDevices",
+"SetConfig",
+"StartScan"
+],
+"DevicePower": [
+"GetConfig",
+"GetStatus",
+"SetConfig"
+],
+"EM": [
+"GetCTTypes",
+"GetConfig",
+"GetStatus",
+"PhaseToPhaseCalib",
+"PhaseToPhaseCalibReset",
+"SetConfig"
+],
+"EM1": [
+"CalibrateFrom",
+"GetCTTypes",
+"GetConfig",
+"GetStatus",
+"RevertToFactoryCalibration",
+"SetConfig"
+],
+"EM1Data": [
+"DeleteAllData",
+"GetConfig",
+"GetData",
+"GetNetEnergies",
+"GetRecords",
+"GetStatus",
+"ResetCounters",
+"SetConfig"
+],
+"EMData": [
+"DeleteAllData",
+"GetConfig",
+"GetData",
+"GetNetEnergies",
+"GetRecords",
+"GetStatus",
+"ResetCounters",
+"SetConfig"
+],
+"Enum": [
+"GetConfig",
+"GetStatus",
+"Set",
+"SetConfig"
+],
+"Eth": [
+"GetConfig",
+"GetStatus",
+"ListClients",
+"SetConfig"
+],
+"Flood": [
+"GetConfig",
+"GetStatus",
+"SetConfig"
+],
+"Group": [
+"GetConfig",
+"GetStatus",
+"Set",
+"SetConfig"
+],
+"HTTP": [
+"GET",
+"POST",
+"Request"
+],
+"Humidity": [
+"GetConfig",
+"GetStatus",
+"SetConfig"
+],
+"Illuminance": [
+"GetConfig",
+"GetStatus",
+"SetConfig"
+],
+"Input": [
+"CheckExpression",
+"GetConfig",
+"GetStatus",
+"ResetCounters",
+"SetConfig",
+"Trigger"
+],
+"KVS": [
+"Delete",
+"Get",
+"GetMany",
+"List",
+"Set"
+],
+"Light": [
+"Calibrate",
+"DimDown",
+"DimStop",
+"DimUp",
+"GetConfig",
+"GetStatus",
+"ResetCounters",
+"Set",
+"SetAll",
+"SetConfig",
+"SetMany",
+"Toggle"
+],
+"Matter": [
+"FactoryReset",
+"GetConfig",
+"GetSetupCode",
+"GetStatus",
+"SetConfig"
+],
+"MbRtuClient": [
+"GetConfig",
+"GetStatus",
+"ReadCoils",
+"ReadDiscreteInputs",
+"ReadHoldingRegisters",
+"ReadInputRegisters",
+"SetConfig",
+"WriteCoils",
+"WriteHoldingRegisters",
+"WriteSingleRegister"
+],
+"Modbus": [
+"GetConfig",
+"GetStatus",
+"SetConfig"
+],
+"Mqtt": [
+"GetConfig",
+"GetStatus",
+"SetConfig"
+],
+"Number": [
+"GetConfig",
+"GetStatus",
+"Set",
+"SetConfig"
+],
+"PM1": [
+"GetConfig",
+"GetStatus",
+"ResetCounters",
+"SetConfig"
+],
+"Pill": [
+"GetConfig",
+"GetStatus",
+"SetConfig"
+],
+"Presence": [
+"AddZone",
+"DeleteZone",
+"GetConfig",
+"GetStatus",
+"LiveTrack",
+"SetConfig",
+"SetSensor",
+"TiltCalibrate"
+],
+"PresenceZone": [
+"GetConfig",
+"GetStatus",
+"SetConfig"
+],
+"RGB": [
+"DimDown",
+"DimStop",
+"DimUp",
+"GetConfig",
+"GetStatus",
+"Set",
+"SetConfig",
+"Toggle"
+],
+"RGBCCT": [
+"DimDown",
+"DimStop",
+"DimUp",
+"GetConfig",
+"GetStatus",
+"Set",
+"SetConfig",
+"Toggle"
+],
+"RGBW": [
+"DimDown",
+"DimStop",
+"DimUp",
+"GetConfig",
+"GetStatus",
+"Set",
+"SetConfig",
+"Toggle"
+],
+"Schedule": [
+"Create",
+"Delete",
+"DeleteAll",
+"Eval",
+"List",
+"Update"
+],
+"Script": [
+"Create",
+"Delete",
+"Eval",
+"GetCode",
+"GetConfig",
+"GetStatus",
+"List",
+"PutCode",
+"SetConfig",
+"Start",
+"Stop"
+],
+"Serial": [
+"GetConfig",
+"SetConfig"
+],
+"Shelly": [
+"CheckForUpdate",
+"DetectLocation",
+"FactoryReset",
+"GetComponents",
+"GetConfig",
+"GetDeviceInfo",
+"GetStatus",
+"ListMethods",
+"ListProfiles",
+"ListTimezones",
+"PutHTTPServerCABundle",
+"PutHTTPServerCert",
+"PutHTTPServerKey",
+"PutTLSClientCert",
+"PutTLSClientKey",
+"PutUserCA",
+"Reboot",
+"ResetWiFiConfig",
+"SetAuth",
+"SetProfile",
+"Update"
+],
+"Smoke": [
+"GetConfig",
+"GetStatus",
+"Mute",
+"SetConfig"
+],
+"Storage": [
+"Delete",
+"DeleteSound",
+"Eject",
+"Format",
+"GetConfig",
+"GetStatus",
+"List",
+"ListSounds",
+"SetConfig",
+"UploadSound"
+],
+"Streamer": [
+"Answer",
+"GetAnswer",
+"Offer",
+"SetStreamSource",
+"StopStream"
+],
+"Switch": [
+"GetConfig",
+"GetStatus",
+"ResetCounters",
+"Set",
+"SetAll",
+"SetConfig",
+"SetMany",
+"Toggle"
+],
+"Sys": [
+"ApplyDefaultConfig",
+"ClearDefaultConfig",
+"CreateBackup",
+"CreateDefaultConfig",
+"DownloadBackup",
+"GetConfig",
+"GetStatus",
+"RestoreBackup",
+"SetConfig",
+"SetTime",
+"StartDiscovery",
+"Status",
+"StopDiscovery",
+"UploadBackup",
+"UploadDefaultConfig"
+],
+"Temperature": [
+"GetConfig",
+"GetStatus",
+"SetConfig"
+],
+"Text": [
+"GetConfig",
+"GetStatus",
+"Set",
+"SetConfig"
+],
+"Voltmeter": [
+"CheckExpression",
+"GetConfig",
+"GetStatus",
+"SetConfig"
+],
+"Webhook": [
+"Create",
+"Delete",
+"DeleteAll",
+"List",
+"ListAllSupported",
+"ListSupported",
+"Update"
+],
+"WiFi": [
+"GetConfig",
+"GetStatus",
+"ListAPClients",
+"Scan",
+"SetConfig"
+],
+"Ws": [
+"GetConfig",
+"GetStatus",
+"SetConfig"
+],
+"XMOD": [
+"ApplyProductJWS",
+"GetInfo",
+"GetProductJWS"
+],
+"Zigbee": [
+"GetConfig",
+"GetStatus",
+"SetConfig",
+"StartNetworkSteering"
+]
+},
+"devices": {
+"IrrigationController": {
+"battery": false,
+"components": [
+"BLE",
+"BTHomeDevice",
+"BTHomeSensor",
+"Boolean",
+"Cloud",
+"Enum",
+"HTTP",
+"KVS",
+"Mqtt",
+"Number",
+"Schedule",
+"Sys",
+"Webhook",
+"WiFi",
+"Ws",
+"XMOD"
+],
+"gen": 0,
+"path": "/gen2/Devices/ShellyX/XT1/IrrigationController",
+"title": "Irrigation Controller"
+},
+"LinkedGoSmartHVACThermostat": {
+"battery": false,
+"components": [
+"BLE",
+"BTHomeDevice",
+"BTHomeSensor",
+"Boolean",
+"Cloud",
+"Enum",
+"HTTP",
+"KVS",
+"Mqtt",
+"Number",
+"Schedule",
+"Sys",
+"Webhook",
+"WiFi",
+"Ws",
+"XMOD"
+],
+"gen": 0,
+"path": "/gen2/Devices/ShellyX/XT1/LinkedGoSmartHVACThermostat",
+"title": "LinkedGo Smart HVAC Thermostat"
+},
+"LinkedGoSmartHeatingThermostat": {
+"battery": false,
+"components": [
+"BLE",
+"BTHomeDevice",
+"BTHomeSensor",
+"Boolean",
+"Cloud",
+"HTTP",
+"KVS",
+"Mqtt",
+"Number",
+"Schedule",
+"Sys",
+"Webhook",
+"WiFi",
+"Ws",
+"XMOD"
+],
+"gen": 0,
+"path": "/gen2/Devices/ShellyX/XT1/LinkedGoSmartHeatingThermostat",
+"title": "LinkedGo Smart Floor Heating Thermostat"
+},
+"NeoAdvancedWaterValve": {
+"battery": false,
+"components": [
+"BLE",
+"BTHomeDevice",
+"BTHomeSensor",
+"Boolean",
+"Cloud",
+"HTTP",
+"KVS",
+"Mqtt",
+"Number",
+"Schedule",
+"Sys",
+"Webhook",
+"WiFi",
+"Ws",
+"XMOD"
+],
+"gen": 0,
+"path": "/gen2/Devices/ShellyX/XT1/NeoAdvancedWaterValve",
+"title": "Neo smart water valve"
+},
+"Ogemray25A": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"Input",
+"Mqtt",
+"Script",
+"Switch",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws"
+],
+"gen": 0,
+"path": "/gen2/Devices/PoweredByShelly/Ogemray25A",
+"title": "Ogemray 25A"
+},
+"Shelly1G3": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"Input",
+"Matter",
+"Mqtt",
+"Script",
+"Switch",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws"
+],
+"gen": 3,
+"path": "/gen2/Devices/Gen3/Shelly1G3",
+"title": "Shelly 1"
+},
+"Shelly1G4": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"Input",
+"Matter",
+"Modbus",
+"Mqtt",
+"Script",
+"Switch",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws",
+"Zigbee"
+],
+"gen": 4,
+"path": "/gen2/Devices/Gen4/Shelly1G4",
+"title": "Shelly 1"
+},
+"Shelly1LG3": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"Input",
+"Matter",
+"Mqtt",
+"Script",
+"Switch",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws"
+],
+"gen": 3,
+"path": "/gen2/Devices/Gen3/Shelly1LG3",
+"title": "Shelly 1L"
+},
+"Shelly1LG4": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"Input",
+"Matter",
+"Mqtt",
+"Script",
+"Switch",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws",
+"Zigbee"
+],
+"gen": 4,
+"path": "/gen2/Devices/Gen4/Shelly1LG4",
+"title": "Shelly 1L"
+},
+"Shelly1PMG3": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"Input",
+"Matter",
+"Mqtt",
+"Script",
+"Switch",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws"
+],
+"gen": 3,
+"path": "/gen2/Devices/Gen3/Shelly1PMG3",
+"title": "Shelly 1 PM"
+},
+"Shelly1PMG4": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"Input",
+"Matter",
+"Modbus",
+"Mqtt",
+"Script",
+"Switch",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws",
+"Zigbee"
+],
+"gen": 4,
+"path": "/gen2/Devices/Gen4/Shelly1PMG4",
+"title": "Shelly 1 PM"
+},
+"Shelly2LG3": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"Input",
+"Matter",
+"Mqtt",
+"Script",
+"Switch",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws"
+],
+"gen": 3,
+"path": "/gen2/Devices/Gen3/Shelly2LG3",
+"title": "Shelly 2L"
+},
+"Shelly2LG4": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"Input",
+"Matter",
+"Mqtt",
+"Script",
+"Switch",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws",
+"Zigbee"
+],
+"gen": 4,
+"path": "/gen2/Devices/Gen4/Shelly2LG4",
+"title": "Shelly 2L"
+},
+"Shelly2PMG3": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"Cover",
+"Input",
+"Matter",
+"Mqtt",
+"Script",
+"Switch",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws"
+],
+"gen": 3,
+"path": "/gen2/Devices/Gen3/Shelly2PMG3",
+"title": "Shelly 2 PM"
+},
+"Shelly2PMG4": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"Cover",
+"Input",
+"Matter",
+"Modbus",
+"Mqtt",
+"Script",
+"Switch",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws",
+"Zigbee"
+],
+"gen": 4,
+"path": "/gen2/Devices/Gen4/Shelly2PMG4",
+"title": "Shelly 2 PM"
+},
+"Shelly3EMG3": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"EM",
+"EM1",
+"EM1Data",
+"EMData",
+"Modbus",
+"Mqtt",
+"Script",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws"
+],
+"gen": 3,
+"path": "/gen2/Devices/Gen3/Shelly3EMG3",
+"title": "Shelly 3EM"
+},
+"ShellyAZPlug": {
+"battery": false,
+"components": [
+"BLE",
+"Cloud",
+"Mqtt",
+"Switch",
+"Sys",
+"WiFi"
+],
+"gen": 3,
+"path": "/gen2/Devices/Gen3/ShellyAZPlug",
+"title": "Shelly AZ Plug"
+},
+"ShellyBluGw": {
+"battery": false,
+"components": [
+"BLE",
+"Cloud",
+"Mqtt",
+"Script",
+"Sys",
+"WiFi",
+"Ws",
+"Zigbee"
+],
+"gen": 2,
+"path": "/gen2/Devices/Gen2/ShellyBluGw",
+"title": "Shelly BLU Gateway"
+},
+"ShellyBluGwG3": {
+"battery": false,
+"components": [
+"BLE",
+"Cloud",
+"Mqtt",
+"Script",
+"Sys",
+"Webhook",
+"WiFi",
+"Ws"
+],
+"gen": 3,
+"path": "/gen2/Devices/Gen3/ShellyBluGwG3",
+"title": "Shelly BLU Gateway Gen3"
+},
+"ShellyCamera": {
+"battery": false,
+"components": [
+"BLE",
+"Camera",
+"CameraZone",
+"Cloud",
+"Mqtt",
+"Script",
+"Storage",
+"Streamer",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws"
+],
+"gen": 3,
+"path": "/gen2/Devices/Gen3/ShellyCamera",
+"title": "Shelly Camera"
+},
+"ShellyCury": {
+"battery": false,
+"components": [
+"BLE",
+"Cloud",
+"Mqtt",
+"Script",
+"Sys",
+"Webhook",
+"WiFi",
+"Ws"
+],
+"gen": 0,
+"path": "/gen2/Devices/PoweredByShelly/ShellyCury",
+"title": "Cury"
+},
+"ShellyDDimmerG3": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"DALI",
+"Input",
+"Light",
+"Mqtt",
+"Script",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws"
+],
+"gen": 3,
+"path": "/gen2/Devices/Gen3/ShellyDDimmerG3",
+"title": "Shelly D Dimmer"
+},
+"ShellyDimmer0110VPMG3": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"Input",
+"Light",
+"Mqtt",
+"Script",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws"
+],
+"gen": 3,
+"path": "/gen2/Devices/Gen3/ShellyDimmer0110VPMG3",
+"title": "Shelly Dimmer 0/1-10V PM"
+},
+"ShellyDimmer0110VPMG4": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"Input",
+"Light",
+"Matter",
+"Mqtt",
+"Script",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws",
+"Zigbee"
+],
+"gen": 4,
+"path": "/gen2/Devices/Gen4/ShellyDimmer0110VPMG4",
+"title": "Shelly Dimmer 0/1-10V PM"
+},
+"ShellyDimmerG3": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"Input",
+"Light",
+"Matter",
+"Mqtt",
+"Script",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws"
+],
+"gen": 3,
+"path": "/gen2/Devices/Gen3/ShellyDimmerG3",
+"title": "Shelly Dimmer"
+},
+"ShellyDimmerG4": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"Input",
+"Light",
+"Matter",
+"Mqtt",
+"Script",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws",
+"Zigbee"
+],
+"gen": 4,
+"path": "/gen2/Devices/Gen4/ShellyDimmerG4",
+"title": "Shelly Dimmer"
+},
+"ShellyDimmerG4US": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"Input",
+"Light",
+"Matter",
+"Mqtt",
+"Script",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws",
+"Zigbee"
+],
+"gen": 4,
+"path": "/gen2/Devices/Gen4/ShellyDimmerG4US",
+"title": "Shelly Dimmer US"
+},
+"ShellyDuoBulbG3": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"CCT",
+"Cloud",
+"Mqtt",
+"Script",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws"
+],
+"gen": 3,
+"path": "/gen2/Devices/Gen3/ShellyDuoBulbG3",
+"title": "Shelly Duo Bulb"
+},
+"ShellyEMG3": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"EM1",
+"EM1Data",
+"Mqtt",
+"Script",
+"Switch",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws"
+],
+"gen": 3,
+"path": "/gen2/Devices/Gen3/ShellyEMG3",
+"title": "Shelly EM"
+},
+"ShellyEMG4": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"EM1",
+"EM1Data",
+"Modbus",
+"Mqtt",
+"Script",
+"Switch",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws",
+"Zigbee"
+],
+"gen": 4,
+"path": "/gen2/Devices/Gen4/ShellyEMG4",
+"title": "Shelly EM"
+},
+"ShellyFlood": {
+"battery": true,
+"components": [
+"BLE",
+"Cloud",
+"DevicePower",
+"Flood",
+"Matter",
+"Mqtt",
+"Sys",
+"WiFi",
+"Ws",
+"Zigbee"
+],
+"gen": 4,
+"path": "/gen2/Devices/Gen4/ShellyFlood",
+"title": "Shelly Flood"
+},
+"ShellyFloodS": {
+"battery": true,
+"components": [
+"BLE",
+"Cloud",
+"DevicePower",
+"Flood",
+"Matter",
+"Mqtt",
+"Sys",
+"WiFi",
+"Ws",
+"Zigbee"
+],
+"gen": 4,
+"path": "/gen2/Devices/Gen4/ShellyFloodS",
+"title": "Shelly Flood S"
+},
+"ShellyHTG3": {
+"battery": true,
+"components": [
+"BLE",
+"Cloud",
+"DevicePower",
+"Humidity",
+"Matter",
+"Mqtt",
+"Sys",
+"Temperature",
+"WiFi",
+"Ws"
+],
+"gen": 3,
+"path": "/gen2/Devices/Gen3/ShellyHTG3",
+"title": "Shelly H&T"
+},
+"ShellyI4G3": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"Input",
+"Mqtt",
+"Script",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws"
+],
+"gen": 3,
+"path": "/gen2/Devices/Gen3/ShellyI4G3",
+"title": "Shelly I4 / I4DC"
+},
+"ShellyI4G4": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"Input",
+"Modbus",
+"Mqtt",
+"Script",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws",
+"Zigbee"
+],
+"gen": 4,
+"path": "/gen2/Devices/Gen4/ShellyI4G4",
+"title": "Shelly I4"
+},
+"ShellyMini1G3": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"Input",
+"Matter",
+"Mqtt",
+"Script",
+"Switch",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws"
+],
+"gen": 3,
+"path": "/gen2/Devices/Gen3/ShellyMini1G3",
+"title": "Shelly 1 Mini"
+},
+"ShellyMini1G4": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"Input",
+"Matter",
+"Modbus",
+"Mqtt",
+"Script",
+"Switch",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws",
+"Zigbee"
+],
+"gen": 4,
+"path": "/gen2/Devices/Gen4/ShellyMini1G4",
+"title": "Shelly 1 Mini"
+},
+"ShellyMini1PMG3": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"Input",
+"Matter",
+"Mqtt",
+"Script",
+"Switch",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws"
+],
+"gen": 3,
+"path": "/gen2/Devices/Gen3/ShellyMini1PMG3",
+"title": "Shelly 1 PM Mini"
+},
+"ShellyMini1PMG4": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"Input",
+"Matter",
+"Modbus",
+"Mqtt",
+"Script",
+"Switch",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws",
+"Zigbee"
+],
+"gen": 4,
+"path": "/gen2/Devices/Gen4/ShellyMini1PMG4",
+"title": "Shelly 1 PM Mini"
+},
+"ShellyMiniEMG4": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"EM1",
+"EM1Data",
+"Modbus",
+"Mqtt",
+"Script",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws",
+"Zigbee"
+],
+"gen": 4,
+"path": "/gen2/Devices/Gen4/ShellyMiniEMG4",
+"title": "Shelly EM Mini"
+},
+"ShellyMiniPMG3": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"Mqtt",
+"PM1",
+"Script",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws"
+],
+"gen": 3,
+"path": "/gen2/Devices/Gen3/ShellyMiniPMG3",
+"title": "Shelly PM Mini"
+},
+"ShellyOutdoorPlugSG3": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"Matter",
+"Mqtt",
+"Script",
+"Switch",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws"
+],
+"gen": 3,
+"path": "/gen2/Devices/Gen3/ShellyOutdoorPlugSG3",
+"title": "Shelly Outdoor Plug S"
+},
+"ShellyPlugCNG3": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"Matter",
+"Mqtt",
+"Script",
+"Switch",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws"
+],
+"gen": 3,
+"path": "/gen2/Devices/Gen3/ShellyPlugCNG3",
+"title": "Shelly Plug CN"
+},
+"ShellyPlugMG3": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"Matter",
+"Mqtt",
+"Script",
+"Switch",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws"
+],
+"gen": 3,
+"path": "/gen2/Devices/Gen3/ShellyPlugMG3",
+"title": "Shelly Plug M"
+},
+"ShellyPlugPMG3": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"Matter",
+"Mqtt",
+"PM1",
+"Script",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws"
+],
+"gen": 3,
+"path": "/gen2/Devices/Gen3/ShellyPlugPMG3",
+"title": "Shelly Plug PM"
+},
+"ShellyPlugSG3": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"Matter",
+"Mqtt",
+"Script",
+"Switch",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws"
+],
+"gen": 3,
+"path": "/gen2/Devices/Gen3/ShellyPlugSG3",
+"title": "Shelly Plug S"
+},
+"ShellyPlugUS": {
+"battery": false,
+"components": [
+"BLE",
+"Cloud",
+"Mqtt",
+"Script",
+"Switch",
+"Sys",
+"WiFi",
+"Ws"
+],
+"gen": 2,
+"path": "/gen2/Devices/Gen2/ShellyPlugUS",
+"title": "Shelly Plus Plug US"
+},
+"ShellyPlugUSG4": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"Illuminance",
+"Matter",
+"Mqtt",
+"Script",
+"Switch",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws",
+"Zigbee"
+],
+"gen": 4,
+"path": "/gen2/Devices/Gen4/ShellyPlugUSG4",
+"title": "Shelly Plug US"
+},
+"ShellyPlus1": {
+"battery": false,
+"components": [
+"BLE",
+"Cloud",
+"Input",
+"Mqtt",
+"Script",
+"Switch",
+"Sys",
+"WiFi",
+"Ws"
+],
+"gen": 2,
+"path": "/gen2/Devices/Gen2/ShellyPlus1",
+"title": "Shelly Plus 1 (Mini)"
+},
+"ShellyPlus10V": {
+"battery": false,
+"components": [
+"BLE",
+"Cloud",
+"Input",
+"Light",
+"Mqtt",
+"Script",
+"Sys",
+"WiFi",
+"Ws"
+],
+"gen": 2,
+"path": "/gen2/Devices/Gen2/ShellyPlus10V",
+"title": "Shelly Plus 0-10V Dimmer"
+},
+"ShellyPlus1PM": {
+"battery": false,
+"components": [
+"BLE",
+"Cloud",
+"Input",
+"Mqtt",
+"Script",
+"Switch",
+"Sys",
+"WiFi",
+"Ws"
+],
+"gen": 2,
+"path": "/gen2/Devices/Gen2/ShellyPlus1PM",
+"title": "Shelly Plus 1 PM (Mini)"
+},
+"ShellyPlus2PM": {
+"battery": false,
+"components": [
+"BLE",
+"Cloud",
+"Cover",
+"Input",
+"Mqtt",
+"Script",
+"Switch",
+"Sys",
+"WiFi",
+"Ws"
+],
+"gen": 2,
+"path": "/gen2/Devices/Gen2/ShellyPlus2PM",
+"title": "Shelly Plus 2 PM"
+},
+"ShellyPlusHT": {
+"battery": true,
+"components": [
+"BLE",
+"Cloud",
+"DevicePower",
+"Humidity",
+"Mqtt",
+"Sys",
+"Temperature",
+"WiFi",
+"Ws"
+],
+"gen": 2,
+"path": "/gen2/Devices/Gen2/ShellyPlusHT",
+"title": "Shelly Plus H&T"
+},
+"ShellyPlusI4": {
+"battery": false,
+"components": [
+"BLE",
+"Cloud",
+"Input",
+"Mqtt",
+"Script",
+"Sys",
+"WiFi",
+"Ws"
+],
+"gen": 2,
+"path": "/gen2/Devices/Gen2/ShellyPlusI4",
+"title": "Shelly Plus I4"
+},
+"ShellyPlusPMMini": {
+"battery": false,
+"components": [
+"BLE",
+"Cloud",
+"Mqtt",
+"PM1",
+"Script",
+"Sys",
+"WiFi",
+"Ws"
+],
+"gen": 2,
+"path": "/gen2/Devices/Gen2/ShellyPlusPMMini",
+"title": "Shelly Plus PM Mini"
+},
+"ShellyPlusPlugIT": {
+"battery": false,
+"components": [
+"BLE",
+"Cloud",
+"Mqtt",
+"Script",
+"Switch",
+"Sys",
+"WiFi",
+"Ws"
+],
+"gen": 2,
+"path": "/gen2/Devices/Gen2/ShellyPlusPlugIT",
+"title": "Shelly Plus Plug IT"
+},
+"ShellyPlusPlugS": {
+"battery": false,
+"components": [
+"BLE",
+"Cloud",
+"Mqtt",
+"Script",
+"Switch",
+"Sys",
+"WiFi",
+"Ws"
+],
+"gen": 2,
+"path": "/gen2/Devices/Gen2/ShellyPlusPlugS",
+"title": "Shelly Plus Plug S"
+},
+"ShellyPlusPlugUK": {
+"battery": false,
+"components": [
+"BLE",
+"Cloud",
+"Mqtt",
+"Script",
+"Switch",
+"Sys",
+"WiFi",
+"Ws"
+],
+"gen": 2,
+"path": "/gen2/Devices/Gen2/ShellyPlusPlugUK",
+"title": "Shelly Plus Plug UK"
+},
+"ShellyPlusRGBWPM": {
+"battery": false,
+"components": [
+"BLE",
+"Cloud",
+"Input",
+"Light",
+"Mqtt",
+"RGB",
+"RGBW",
+"Script",
+"Sys",
+"WiFi",
+"Ws"
+],
+"gen": 2,
+"path": "/gen2/Devices/Gen2/ShellyPlusRGBWPM",
+"title": "Shelly Plus RGBW PM"
+},
+"ShellyPlusSmoke": {
+"battery": true,
+"components": [
+"BLE",
+"Cloud",
+"DevicePower",
+"Mqtt",
+"Smoke",
+"Sys",
+"WiFi",
+"Ws"
+],
+"gen": 2,
+"path": "/gen2/Devices/Gen2/ShellyPlusSmoke",
+"title": "Shelly Plus Smoke"
+},
+"ShellyPlusUni": {
+"battery": false,
+"components": [
+"BLE",
+"Cloud",
+"Humidity",
+"Input",
+"Mqtt",
+"Script",
+"Switch",
+"Sys",
+"Temperature",
+"Voltmeter",
+"WiFi",
+"Ws"
+],
+"gen": 2,
+"path": "/gen2/Devices/Gen2/ShellyPlusUni",
+"title": "Shelly Plus Uni"
+},
+"ShellyPlusWallDimmer": {
+"battery": false,
+"components": [
+"BLE",
+"Cloud",
+"Light",
+"Mqtt",
+"Script",
+"Sys",
+"WiFi",
+"Ws"
+],
+"gen": 2,
+"path": "/gen2/Devices/Gen2/ShellyPlusWallDimmer",
+"title": "Shelly Plus WallDimmer"
+},
+"ShellyPowerStripG4": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"Matter",
+"Mqtt",
+"Script",
+"Switch",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws",
+"Zigbee"
+],
+"gen": 4,
+"path": "/gen2/Devices/Gen4/ShellyPowerStripG4",
+"title": "Shelly PowerStrip"
+},
+"ShellyPresenceG4": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"Illuminance",
+"Matter",
+"Mqtt",
+"Presence",
+"PresenceZone",
+"Script",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws",
+"Zigbee"
+],
+"gen": 4,
+"path": "/gen2/Devices/Gen4/ShellyPresenceG4",
+"title": "Shelly Presence"
+},
+"ShellyPro1": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"Eth",
+"Input",
+"MbRtuClient",
+"Mqtt",
+"Script",
+"Switch",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws"
+],
+"gen": 2,
+"path": "/gen2/Devices/Gen2/ShellyPro1",
+"title": "Shelly Pro 1"
+},
+"ShellyPro1PM": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"Eth",
+"Input",
+"Mqtt",
+"Script",
+"Switch",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws"
+],
+"gen": 2,
+"path": "/gen2/Devices/Gen2/ShellyPro1PM",
+"title": "Shelly Pro 1 PM"
+},
+"ShellyPro2": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"Eth",
+"Input",
+"MbRtuClient",
+"Mqtt",
+"Script",
+"Switch",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws"
+],
+"gen": 2,
+"path": "/gen2/Devices/Gen2/ShellyPro2",
+"title": "Shelly Pro 2"
+},
+"ShellyPro2PM": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"Cover",
+"Eth",
+"Input",
+"Mqtt",
+"Script",
+"Switch",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws"
+],
+"gen": 2,
+"path": "/gen2/Devices/Gen2/ShellyPro2PM",
+"title": "Shelly Pro 2 PM"
+},
+"ShellyPro3": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"Eth",
+"Input",
+"Mqtt",
+"Script",
+"Switch",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws"
+],
+"gen": 2,
+"path": "/gen2/Devices/Gen2/ShellyPro3",
+"title": "Shelly Pro 3"
+},
+"ShellyPro3EM": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"EM",
+"EM1",
+"EM1Data",
+"EMData",
+"Eth",
+"MbRtuClient",
+"Modbus",
+"Mqtt",
+"Script",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws"
+],
+"gen": 2,
+"path": "/gen2/Devices/Gen2/ShellyPro3EM",
+"title": "Shelly Pro 3 EM (400)"
+},
+"ShellyPro4PM": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"Eth",
+"Input",
+"Mqtt",
+"Script",
+"Switch",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws"
+],
+"gen": 2,
+"path": "/gen2/Devices/Gen2/ShellyPro4PM",
+"title": "Shelly Pro 4 PM"
+},
+"ShellyProCB": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"CB",
+"Cloud",
+"Eth",
+"Mqtt",
+"Script",
+"Sys",
+"Virtual",
+"Voltmeter",
+"WiFi",
+"Ws"
+],
+"gen": 2,
+"path": "/gen2/Devices/Gen2/ShellyProCB",
+"title": "Shelly Pro CB"
+},
+"ShellyProDimmer0110VPM": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"Eth",
+"Input",
+"Light",
+"Mqtt",
+"Script",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws"
+],
+"gen": 2,
+"path": "/gen2/Devices/Gen2/ShellyProDimmer0110VPM",
+"title": "Shelly Pro Dimmer 0/1-10V PM"
+},
+"ShellyProDimmer1PM": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"Eth",
+"Input",
+"Light",
+"Mqtt",
+"Script",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws"
+],
+"gen": 2,
+"path": "/gen2/Devices/Gen2/ShellyProDimmer1PM",
+"title": "Shelly Pro Dimmer 1 PM"
+},
+"ShellyProDimmer2PM": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"Eth",
+"Input",
+"Light",
+"Mqtt",
+"Script",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws"
+],
+"gen": 2,
+"path": "/gen2/Devices/Gen2/ShellyProDimmer2PM",
+"title": "Shelly Pro Dimmer 2 PM"
+},
+"ShellyProDualCoverPM": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"Cover",
+"Eth",
+"Input",
+"Mqtt",
+"Script",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws"
+],
+"gen": 2,
+"path": "/gen2/Devices/Gen2/ShellyProDualCoverPM",
+"title": "Shelly Pro Dual Cover PM"
+},
+"ShellyProEM": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"EM1",
+"EM1Data",
+"Eth",
+"MbRtuClient",
+"Modbus",
+"Mqtt",
+"Script",
+"Switch",
+"Sys",
+"Virtual",
+"Webhook",
+"WiFi",
+"Ws"
+],
+"gen": 2,
+"path": "/gen2/Devices/Gen2/ShellyProEM",
+"title": "Shelly Pro EM"
+},
+"ShellyProRGBWWPM": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"CCT",
+"Cloud",
+"Eth",
+"Input",
+"Light",
+"Mqtt",
+"RGB",
+"Script",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws"
+],
+"gen": 2,
+"path": "/gen2/Devices/Gen2/ShellyProRGBWWPM",
+"title": "Shelly Pro RGBWW PM"
+},
+"ShellyRGBCCTBulbG3": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"Mqtt",
+"RGBCCT",
+"Script",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws"
+],
+"gen": 3,
+"path": "/gen2/Devices/Gen3/ShellyRGBCCTBulbG3",
+"title": "Shelly RGBCCT Bulb"
+},
+"ShellyShutter": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"Cover",
+"Input",
+"Mqtt",
+"Script",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws"
+],
+"gen": 3,
+"path": "/gen2/Devices/Gen3/ShellyShutter",
+"title": "Shelly Shutter"
+},
+"SmartWaterValve": {
+"battery": false,
+"components": [
+"BLE",
+"BTHomeDevice",
+"BTHomeSensor",
+"Boolean",
+"Button",
+"Cloud",
+"HTTP",
+"KVS",
+"Mqtt",
+"Number",
+"Schedule",
+"Sys",
+"Webhook",
+"WiFi",
+"Ws",
+"XMOD"
+],
+"gen": 0,
+"path": "/gen2/Devices/ShellyX/XT1/SmartWaterValve",
+"title": "Smart Water Valve"
+},
+"ThePill": {
+"battery": false,
+"components": [
+"BLE",
+"Cloud",
+"Humidity",
+"Input",
+"MbRtuClient",
+"Modbus",
+"Mqtt",
+"Pill",
+"Script",
+"Serial",
+"Switch",
+"Sys",
+"Temperature",
+"Virtual",
+"Voltmeter",
+"WiFi"
+],
+"gen": 3,
+"path": "/gen2/Devices/Gen3/ThePill",
+"title": "The Pill by Shelly"
+},
+"TopACPortableEVCharger": {
+"battery": false,
+"components": [
+"BLE",
+"BTHomeDevice",
+"BTHomeSensor",
+"Boolean",
+"Cloud",
+"Enum",
+"HTTP",
+"KVS",
+"Mqtt",
+"Number",
+"Schedule",
+"Sys",
+"Webhook",
+"WiFi",
+"Ws",
+"XMOD"
+],
+"gen": 0,
+"path": "/gen2/Devices/ShellyX/XT1/TopACPortableEVCharger",
+"title": "Top AC Portable EV Charger"
+},
+"YihaoYH002A": {
+"battery": false,
+"components": [
+"BLE",
+"BTHome",
+"Cloud",
+"Cover",
+"Mqtt",
+"Script",
+"Sys",
+"Virtual",
+"WiFi",
+"Ws"
+],
+"gen": 0,
+"path": "/gen2/Devices/PoweredByShelly/YihaoYH002A",
+"title": "Yihao YH002-A"
+}
+}
+}

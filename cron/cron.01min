@@ -1,0 +1,11 @@
+#!/bin/bash
+# Watchdog: restart the Shelly daemon if it is not running or hangs
+if [ -z "$LBHOMEDIR" ]; then
+    [ -r /etc/environment ] && . /etc/environment
+fi
+if [ -z "$LBHOMEDIR" ]; then
+    LBHOMEDIR="$(cd "$(dirname "$(readlink -f "$0")")/../../.." && pwd)"
+fi
+export LBHOMEDIR
+bash "$LBHOMEDIR/bin/plugins/shellymgr/shelly.sh" check >/dev/null 2>&1
+exit 0

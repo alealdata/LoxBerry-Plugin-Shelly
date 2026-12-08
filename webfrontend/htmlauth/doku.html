@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Shelly Manager – Dokumentation</title>
+<style>:root{color-scheme:light}body{font-family:"Segoe UI",system-ui,Roboto,Arial,sans-serif;line-height:1.55;color:#1f2933;background:#f5f7fa;margin:0}main{max-width:820px;margin:0 auto;padding:26px 18px 60px}h1{margin:0 0 8px}h2{margin:0 0 8px;font-size:20px}section,nav{background:#fff;border:1px solid #e3e8ee;border-radius:14px;padding:16px 20px;margin:14px 0}li{margin:5px 0}code{background:#eef1f4;padding:2px 6px;border-radius:6px;word-break:break-all}a{color:#467310}@media print{body{background:#fff}section,nav{break-inside:avoid}}</style></head>
+<body><main><h1>Shelly Manager</h1>
+<div class="sh-help">
+<p>Mit dem <b>Shelly Manager</b> holst du deine Shelly-, Bluetooth- und Zigbee-Geräte in Loxone. Alles läuft bei dir zu Hause, ohne Cloud.</p>
+
+<nav><b>Inhalt</b><ol><li><a href="#k1">So fängst du an</a></li><li><a href="#k2">Die Übersicht</a></li><li><a href="#k3">Ein Gerät fehlt?</a></li><li><a href="#k4">Namen, Raum und Kategorie</a></li><li><a href="#k5">Loxone – der direkte Weg (empfohlen)</a></li><li><a href="#k6">Loxone – über MQTT</a></li><li><a href="#k7">Befehle testen</a></li><li><a href="#k8">Bluetooth-Geräte (Shelly BLU)</a></li><li><a href="#k9">Zigbee-Geräte</a></li><li><a href="#k10">Actions – der Shelly löst etwas aus</a></li><li><a href="#k11">Firmware aktualisieren</a></li><li><a href="#k12">Einstellungen</a></li><li><a href="#k13">Wenn etwas nicht klappt</a></li></ol></nav>
+<section id="k1"><h2>1. So fängst du an</h2>
+<ol>
+<li>Öffne <b>Geräte</b> und klicke auf <b>Jetzt suchen</b>.</li>
+<li>Gib jedem gefundenen Gerät einen Namen und klicke auf <b>Hinzufügen</b>.</li>
+<li>Öffne <b>Loxone</b> und hake beim Gerät <b>UDP aktiv</b> an.</li>
+<li>Lade die beiden Vorlagen: den blauen Knopf <b>Eingänge</b> (Werte, Shelly → Loxone) und den orangen Knopf <b>Ausgänge</b> (Schalten, Loxone → Shelly). Hat ein Gerät nur einen der Knöpfe, lade nur diese. Die Farben gelten im ganzen Reiter: blau = virtueller Eingang in Loxone, orange = virtueller Ausgang.</li>
+<li>Öffne Loxone Config: <b>Virtuelle Eingänge</b> bzw. <b>Ausgänge → Vordefinierte Geräte → Vorlage importieren</b>.</li>
+</ol>
+<p>Fertig. Die Werte kommen an, sobald sich am Gerät etwas ändert.</p>
+</section>
+
+<section id="k2"><h2>2. Die Übersicht</h2>
+<ul>
+<li>Jedes Gerät hat eine Karte. Dort siehst du die Werte und kannst schalten.</li>
+<li><b>Balken</b> zeigen den Empfang: rot ist schwach, grün ist sehr gut.</li>
+<li>Die <b>Batterie</b> zeigt, wie voll sie ist. Rot heißt: bald wechseln.</li>
+<li><b>Öffnen ↗</b> bringt dich auf die Seite des Shelly.</li>
+<li>Unter <b>Mehr</b> findest du Firmware, Raum und Kategorie.</li>
+</ul>
+</section>
+
+<section id="k3"><h2>3. Ein Gerät fehlt?</h2>
+<ul>
+<li><b>Batteriegerät?</b> Es schläft meistens. Drücke kurz die Taste am Gerät und suche gleich noch einmal.</li>
+<li><b>Meldet es sich nur einmal am Tag?</b> Starte die <b>Lange Gerätesuche</b> mit 36 Stunden. Du kannst die Seite dabei schließen.</li>
+<li><b>Anderes WLAN oder Netz?</b> Trage es in den Einstellungen bei „Weitere Netze durchsuchen“ ein.</li>
+<li><b>Du kennst die IP-Adresse?</b> Unter „Gerät nicht gefunden?“ kannst du sie eingeben.</li>
+</ul>
+<p>Nach dem Hinzufügen eines Batteriegeräts: noch einmal aufwecken und auf <b>Verbinden</b> klicken. Danach meldet es sich selbst.</p>
+</section>
+
+<section id="k4"><h2>4. Namen, Raum und Kategorie</h2>
+<ul>
+<li><b>Umbenennen:</b> Doppelklick auf den Namen. Das geht bei Geräten, Schaltern, Eingängen und Sensoren.</li>
+<li><b>Zurück zum alten Namen:</b> im selben Feld „Originalname“ anhaken.</li>
+<li>Den Gerätenamen trägt das Plugin auch im Shelly ein. Änderst du ihn im Shelly, übernimmt ihn das Plugin.</li>
+<li><b>Kein Bild vom Hersteller?</b> Das Plugin schlägt anhand der Sensoren und Schalter ein Modell vor. Klicke auf <b>Ja</b>, <b>Andere</b> oder <b>Nein</b>. Ändern kannst du es unter „Mehr“ → <b>Modell / Bild</b>.</li>
+<li><b>Raum und Kategorie:</b> Lies einmal deine Loxone-Projektdatei ein. Danach wählst du beides unter „Mehr“ aus.</li>
+</ul>
+<p><b>Gerät suchen:</b> In „Geräte“, „Bluetooth &amp; Zigbee“ und „Loxone“ findest du ein Suchfeld. Sind Räume oder Kategorien vergeben, kannst du auch danach filtern.</p>
+<p>Die Loxone-Vorlagen behalten immer die ursprünglichen Namen.</p>
+</section>
+
+<section id="k5"><h2>5. Loxone – der direkte Weg (empfohlen)</h2>
+<p>Der Shelly redet selbst mit dem Miniserver. Das klappt auch, wenn der LoxBerry aus ist.</p>
+<ol>
+<li><b>Miniserver</b> auswählen.</li>
+<li><b>UDP aktiv</b> anhaken. Der Port wird vorgeschlagen. Ist er <b>rot</b>, wird er schon benutzt: nimm einen anderen. Vorgeschlagen werden nur Ports, die auf diesem LoxBerry niemand verwendet: weder Loxone, das MQTT-Gateway, ein anderer Shelly, das eingelesene Loxone-Projekt noch ein anderes Plugin (z. B. Abfallkalender, Stellantis). Alle bekannten Ports zeigt <b>Bekannte UDP-Ports auf diesem LoxBerry</b> unter „Anbindung wählen“.</li>
+<li>Wenn gefragt: Shelly neu starten lassen.</li>
+<li>Vorlagen laden und in Loxone Config importieren.</li>
+</ol>
+<ul>
+<li><b>Später kommt etwas dazu?</b> Klicke auf <b>➕ Einzeln</b>. Neues ist mit „neu“ markiert und lässt sich einzeln kopieren.</li>
+<li><b>In Loxone steht 0?</b> Der Shelly meldet nur Änderungen. Schalte einmal.</li>
+<li><b>Ein Befehl wirkt nicht?</b> Stelle die Adresse von „.local-Name“ auf „IP-Adresse“ um.</li>
+<li><b>Ein/Aus einzeln kopiert?</b> Trage beim Befehl ein: 102 wird zu 0, 116 wird zu 1. In der Vorlage ist das schon fertig.</li>
+</ul>
+<p>Ältere Geräte (Gen1) liefern ihre Werte nur über MQTT, schalten geht direkt. Zigbee geht nur über MQTT.</p>
+</section>
+
+<section id="k6"><h2>6. Loxone – über MQTT</h2>
+<ol>
+<li><b>A. Wer liefert die Werte?</b> Nimm <b>Das Plugin</b>, das passt für alle Geräte. <b>Jeder Shelly selbst</b> geht nur, wenn MQTT im Shelly eingerichtet ist.</li>
+<li><b>B. UDP oder HTTP?</b> Das erkennt das Plugin meist selbst. Sonst nimm, was in deinem MQTT-Gateway eingestellt ist.</li>
+<li><b>C. Was soll abonniert werden?</b> <b>Alles</b> oder <b>Auswahl</b>. Bei der Auswahl hakst du Geräte, Schaltkanäle, Taster und Messwerte des Shelly an. Dann auf <b>Abonnieren</b> klicken.</li>
+<li>Lade die Vorlagen <b>Eingänge</b> und <b>Ausgänge</b>, für ein Gerät oder für alle.</li>
+</ol>
+<p><b>Vorlage geändert?</b> Ändern sich Abonnement, Topic, Port oder Adresse, zeigt das Gerät „geändert – Vorlage neu laden“. Lade sie dann neu und importiere sie noch einmal in Loxone.</p>
+<p>Unter „In Loxone übernehmen“ hat jedes Gerät wie bei Direkt eine eigene Zeile: Der Haken <b>In MQTT abonniert</b> abonniert alle Werte des Geräts oder keinen, sofort im Plugin und im MQTT-Gateway. Unter <b>➕ Einzeln</b> hat jeder Eingang seinen eigenen Haken <b>abonniert</b>. <b>📋 Virtueller Eingang</b> (bei HTTP) kopiert genau die Bezeichnung, die der virtuelle Eingang in Loxone bekommen muss; sie steht auch unter dem Wert. Bei UDP kopiert <b>📋 Erkennung</b> die Befehlserkennung und <b>Name</b> den Namen für den Befehl. Ist „Alles“ abonniert und du nimmst einen Haken weg, stellt das Plugin auf „Auswahl“ um; alles andere bleibt abonniert. Beim MQTT-Gateway V1 mit den Topics der Shellys gilt ein Abonnement immer für alle Werte eines Topics, daher wechseln manche Haken gemeinsam. Zum Schalten ist kein Abonnement nötig.</p>
+<p><b>Abgleich mit dem MQTT-Gateway:</b> Was du hier abonnierst, steht auch im MQTT-Gateway. Was du dort hinzufügst oder löschst, wird hier übernommen. Das gilt für die Werte deiner Geräte, andere Abonnements bleiben unberührt. Das dauert höchstens ein paar Sekunden; der Dienst muss laufen.</p>
+<p><b>Shellys sollen selbst an MQTT senden?</b> Öffne <b>Einstellungen → MQTT der Shellys</b>. Dort stellst du alle auf einmal ein. Danach genügt ein Abonnement für alle: <code>shellies/#</code>.</p>
+</section>
+
+<section id="k7"><h2>7. Befehle testen</h2>
+<ul>
+<li>Beim Gerät auf <b>🧪 Testen</b> klicken (unter Vorlagen) oder <b>➕ Einzeln</b> öffnen. <b>▶</b> sendet den Befehl sofort, je nach Anbindung über HTTP oder MQTT.</li>
+<li>Darunter stehen Befehl und Antwort, beides mit <b>Kopieren</b>. Die Antwort ist der Zustand, den das Gerät nach dem Befehl meldet. <b>Für Loxone</b> kopiert den Befehl ohne Adresse. Unter <b>Mögliche Befehle</b> wählst du aus, was dieses Gerät laut Shelly-Doku kann; der Befehl kommt in das Feld darunter. Befehle mit ⚠ greifen ins Gerät ein und fragen vor dem Senden nach. <b>Befehl bei EIN/AUS</b> kopiert den Befehl und setzt ihn gleich in das Feld „Eigener Befehl“. Dort kannst du auch selbst etwas eingeben oder mit <b>Einfügen</b> einsetzen.</li>
+<li>Danach fragt das Plugin das Gerät selbst: <b>✓ Ausgeführt</b> heißt, der Zustand hat sich wie gewünscht geändert. <b>Angenommen</b> heißt, der Befehl kam an, ist aber nicht beweisbar (z. B. war es schon ein). <b>✕ Nicht ausgeführt</b> nennt den Grund, soweit bekannt.</li>
+<li>Vorsicht: Es wird wirklich geschaltet.</li>
+</ul>
+</section>
+<section id="k8"><h2>8. Bluetooth-Geräte (Shelly BLU)</h2>
+<p>Ein Shelly in der Nähe empfängt sie für dich.</p>
+<ol>
+<li>Öffne <b>Bluetooth &amp; Zigbee</b> und wähle einen Shelly in der Nähe.</li>
+<li>Klicke auf <b>Suchen</b> und halte die Taste am BLU-Gerät etwa 10 Sekunden gedrückt.</li>
+<li>Klicke auf <b>Hinzufügen</b>.</li>
+</ol>
+<ul>
+<li>Das geht mit Gen3, Gen4 und den Pro-Geräten der Gen2. Für Plus-Geräte nimm „Anderer Weg“ weiter unten auf der Seite.</li>
+<li><b>Loxone</b> bringt dich zum Shelly, der das Gerät empfängt. Dort kopierst du die Werte.</li>
+</ul>
+</section>
+
+<section id="k9"><h2>9. Zigbee-Geräte</h2>
+<p>Ein Shelly kann keine Zigbee-Geräte aufnehmen. Du brauchst einen Zigbee-USB-Stick und das kostenlose Programm <b>Zigbee2MQTT</b>. Schalte es unter <b>Bluetooth &amp; Zigbee → Zigbee</b> ein, dann erscheinen die Geräte hier.</p>
+</section>
+
+<section id="k10"><h2>10. Actions – der Shelly löst etwas aus</h2>
+<p>Beispiel: Ein Taster am Shelly soll einen Eingang in Loxone schalten.</p>
+<ol>
+<li>Lege in Loxone einen virtuellen Eingang an. Lege dazu einen eigenen Benutzer an, der nur diesen Eingang bedienen darf.</li>
+<li>Öffne im Plugin <b>Geräte → ⚡ Actions</b>.</li>
+<li>Wähle bei <b>Wenn …</b> das Ereignis, z. B. „kurz gedrückt“.</li>
+<li>Wähle <b>Miniserver</b> und trage Eingang, Benutzer und Passwort ein.</li>
+<li>Klicke auf <b>Testen</b>. Steht dort „Angekommen“, dann auf <b>Action speichern</b>.</li>
+</ol>
+<p>Statt des Miniservers kannst du auch einen anderen Shelly schalten. <b>Wichtig:</b> Das Passwort ist im Shelly lesbar. Nimm deshalb nie den Administrator.</p>
+</section>
+
+<section id="k11"><h2>11. Firmware aktualisieren</h2>
+<ol>
+<li>Klicke in der Übersicht unter <b>Mehr</b> auf <b>Firmware wählen</b>.</li>
+<li>Nimm <b>Stabil</b>. Beta ist nur zum Testen.</li>
+<li>Klicke auf <b>Installieren</b> und warte.</li>
+</ol>
+<p>Die Karte zeigt den Fortschritt. Trenne das Gerät so lange nicht vom Strom.</p>
+<p><b>Alle auf einmal:</b> In der Übersicht auf <b>⬆ Alle aktualisieren</b> klicken. Das Plugin fragt alle Shellys nach neuer <b>stabiler</b> Firmware und zeigt eine Liste zum Abhaken. Batteriegeräte werden übersprungen; sie lassen sich wie oben einzeln aktualisieren, solange sie wach sind.</p>
+</section>
+
+<section id="k12"><h2>12. Einstellungen</h2>
+<ul>
+<li><b>Passwort der Geräte:</b> nur nötig, wenn deine Shellys geschützt sind.</li>
+<li><b>Friendly Names verwenden:</b> nimmt deine Namen auch für MQTT. Vorhandene Eingänge in Loxone musst du dann anpassen.</li>
+<li><b>Stil:</b> Aussehen des Plugins: Aktuell, Loxone oder Shelly.</li>
+<li><b>Bilder des Herstellers:</b> zeigt Produktbilder von shelly.cloud. Standardmäßig aus, weil dein Browser dabei deine Internet-Adresse an Shelly übermittelt. Ohne sie zeigt das Plugin eigene Symbole.</li>
+<li><b>Updates:</b> schaut regelmäßig nach neuen Shelly-Modellen.</li>
+<li><b>Sicherung:</b> speichert deine Einstellungen, auch auf PC, NAS oder USB.</li>
+<li><b>Expertenmodus:</b> zeigt technische Einstellungen. Im Alltag brauchst du ihn nicht.</li>
+</ul>
+</section>
+
+<section id="k13"><h2>13. Wenn etwas nicht klappt</h2>
+<ul>
+<li><b>Gerät „nicht erreichbar“:</b> Hat es Strom? Ist es im WLAN? Ist der Empfang rot?</li>
+<li><b>Keine Werte in Loxone (direkt):</b> Ist „UDP aktiv“ angehakt? Steht in Loxone derselbe Port? Ist er rot? Starte den Shelly einmal neu.</li>
+<li><b>Keine Werte in Loxone (MQTT):</b> Ist das Abonnement eingetragen? Läuft der Dienst? Sonst erscheint oben ein Hinweis mit „Dienst starten“.</li>
+<li><b>Schalten geht nicht:</b> Hat der Shelly ein Passwort? Dann nimm MQTT.</li>
+<li><b>Batteriegerät meldet nichts:</b> aufwecken und noch einmal „Verbinden“ klicken.</li>
+<li><b>Action kommt nicht an:</b> Auf „Testen“ klicken. 401 heißt: Passwort falsch. 403: Benutzer darf das nicht. 404: Name des Eingangs falsch.</li>
+<li><b>Immer noch ein Problem?</b> Unter Einstellungen → <b>Protokoll</b> steht, was passiert ist.</li>
+</ul>
+</section>
+</div>
+
+
+</main></body></html>

@@ -1,0 +1,10 @@
+#!/bin/bash
+# Runs as root on uninstall
+PFOLDER=${3:-shellymgr}
+LBHOME=${5:-$LBHOMEDIR}
+LBHOMEDIR="$LBHOME" bash "$LBHOME/bin/plugins/$PFOLDER/shelly.sh" stop 2>/dev/null
+pkill -f "plugins/$PFOLDER/shelly.py daemon" 2>/dev/null
+# take the subscriptions of the plugin out of the MQTT gateway (not during an upgrade)
+[ -d "$LBHOME/data/plugins/.${PFOLDER}_upgrade" ] || LBHOMEDIR="$LBHOME" python3 "$LBHOME/bin/plugins/$PFOLDER/shelly.py" gw-clean >/dev/null 2>&1
+echo "<OK> Shelly-Daemon gestoppt"
+exit 0

@@ -1,0 +1,16 @@
+#!/bin/bash
+# Started by LoxBerry as root at boot. Starts the Shelly daemon as user loxberry.
+# Installed as <LBHOMEDIR>/system/daemons/plugins/<name> -> LBHOMEDIR is three levels up.
+PLUGINNAME=shellymgr
+if [ -z "$LBHOMEDIR" ]; then
+    [ -r /etc/environment ] && . /etc/environment
+fi
+if [ -z "$LBHOMEDIR" ]; then
+    LBHOMEDIR="$(cd "$(dirname "$(readlink -f "$0")")/../../.." && pwd)"
+fi
+export LBHOMEDIR
+BIN="$LBHOMEDIR/bin/plugins/$PLUGINNAME/shelly.sh"
+mkdir -p "$LBHOMEDIR/log/plugins/$PLUGINNAME"
+chown loxberry:loxberry "$LBHOMEDIR/log/plugins/$PLUGINNAME"
+su loxberry -s /bin/bash -c "LBHOMEDIR='$LBHOMEDIR' bash '$BIN' start" &
+exit 0
